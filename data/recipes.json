@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Tomato Pasta",
+    "image": "/images/tomato-pasta.jpg",
+    "ingredients": [
+      { "name": "Tomato", "quantity": "2 cups" },
+      { "name": "Pasta", "quantity": "200g" },
+      { "name": "Olive Oil", "quantity": "2 tbsp" }
+    ],
+    "dietaryTags": ["Vegetarian"],
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 15
+  },
+  {
+    "id": 2,
+    "name": "Avocado Toast",
+    "image": "/images/avocado-toast.jpg",
+    "ingredients": [
+      { "name": "Avocado", "quantity": "1" },
+      { "name": "Bread", "quantity": "2 slices" },
+      { "name": "Salt", "quantity": "to taste" }
+    ],
+    "dietaryTags": ["Vegan", "Nut-Free"],
+    "difficulty": "Easy",
+    "prepTime": 5,
+    "cookTime": 5
+  }
+]
